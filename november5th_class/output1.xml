@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="Test">
+		<classes>
+			<class name="testNG.TestNG_H_ExecutionOn_XML_File" />
+			<class name="testNG.TestNG_D_Description_Feature" />
+			<class name="testNG.TestNG_E_Depends_On_Method" />
+			<class name="testNG.TestNG_L_CrossBrowsertesting" />
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->
